@@ -25,7 +25,6 @@ Optional checks are available when needed:
 
 ```bash
 pnpm run check:providers
-scripts/smoke-test.sh
 ```
 
 The provider check uses live services and is not part of CI. Run the smoke
