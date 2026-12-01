@@ -29,8 +29,14 @@ scripts/smoke-test.sh
 ```
 
 The provider check uses live services and is not part of CI. Run the smoke
-test against `deploy/scripts/run-local.sh` when the container smoke test is
-available.
+test against the local server URL when the container smoke test is available:
+
+```bash
+scripts/smoke-test.sh http://localhost:3500
+```
+
+`deploy/scripts/run-local.sh` serves on port 3500 by default; pass a different
+URL when using another port.
 
 ## Pull requests
 
